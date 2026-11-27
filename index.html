@@ -8,11 +8,10 @@
     <link rel="stylesheet" href="styles/style.css">
 </head>
 <body>
-
-    <header>
-        <nav>
-            <h2 class="logo">MyPortfolio</h2>
-            <ul>
+    <header class="site-header">
+        <nav class="site-nav" aria-label="Main navigation">
+            <a class="logo" href="#home">MyPortfolio</a>
+            <ul class="nav-links">
                 <li><a href="#home">Home</a></li>
                 <li><a href="#about">About</a></li>
                 <li><a href="#skills">Skills</a></li>
@@ -22,76 +21,102 @@
         </nav>
     </header>
 
-    <section id="home" class="hero">
-        <div class="hero-content">
-            <h3>Hello, I'm</h3>
-            <h1>John Roland Garche</h1>
-            <h2>Student | Future Web Developer</h2>
-            <p>Welcome to my personal portfolio website!</p>
-            <a href="#about" class="btn">Learn More</a>
-        </div>
-
-        <img src="./assets/Profile.jpg" alt="My Profile Picture">
-    </section>
-
-    <section id="about">
-        <h2>About Me</h2>
-        <p>
-            Hello! My name is Marky Louise A. Gonzales. I am a student
-            passionate about technology, creativity, and
-            web development. I enjoy learning new skills
-            and creating meaningful projects.
-        </p>
-    </section>
-
-    <section id="skills">
-        <h2>My Skills</h2>
-        <div class="skill-group">
-            <h3>Coding Languages</h3>
-            <div class="skills-container">
-                <div class="skill language">HTML</div>
-                <div class="skill language">CSS</div>
-                <div class="skill language">Basic PHP</div>
-                <div class="skill language">JavaScript</div>
-                <div class="skill language">SQL</div>
+    <main>
+        <section id="home" class="hero" aria-labelledby="hero-title">
+            <div class="hero-inner">
+                <div class="hero-content">
+                    <p class="eyebrow">Hello, I'm</p>
+                    <h1 id="hero-title">John Roland Garche</h1>
+                    <h2>Student <span aria-hidden="true">|</span> Future Web Developer</h2>
+                    <p class="hero-intro">Welcome to my personal portfolio website!</p>
+                    <a href="#about" class="button">Learn More <span aria-hidden="true">→</span></a>
+                </div>
+                <div class="portrait-wrap">
+                    <div class="portrait-frame">
+                        <img src="./assets/Profile.jpg" alt="My Profile Picture">
+                    </div>
+                </div>
             </div>
-        </div>
-        <div class="skill-group">
-            <h3>General Skills</h3>
-            <div class="skills-container">
-                <div class="skill">Communication</div>
-                <div class="skill">Problem Solving</div>
-                <div class="skill">Basic Graphic Design</div>
-                <div class="skill">Basic UI/UX Design</div>
-                <div class="skill">Basic Troubleshooting</div>
-        </div>
-    </section>
+        </section>
 
-    <section id="projects">
-        <h2>My Projects</h2>
-        <div class="project-card">
-            <h3>Personal Portfolio Website</h3>
-            <p>A website showcasing my background, skills,
-            and projects using HTML and CSS.</p>
-        </div>
-        <br>
-        <div class="project-card">
-            <h3>KCC Landing Page</h3>
-            <p>A responsive landing page for KCC with modern design and functionality.</p>
-        </div>
-    </section>
-     
+        <div class="page-content">
+            <section id="about" class="section about-section" aria-labelledby="about-title">
+                <div class="section-heading">
+                    <h2 id="about-title">About Me</h2>
+                </div>
+                <div class="about-card">
+                    <span class="card-mark" aria-hidden="true">“</span>
+                    <p>
+                        Hello! My name is Marky Louise A. Gonzales. I am a student
+                        passionate about technology, creativity, and
+                        web development. I enjoy learning new skills
+                        and creating meaningful projects.
+                    </p>
+                </div>
+            </section>
 
-    <section id="contact">
-        <h2>Contact Me</h2>
-        <p>Email: johnrolandgarche@email.com</p>
-        <p>Facebook: <a href="https://www.facebook.com/johnroland.garche" target="_blank">John Roland Garche</a></p>
-        <p>GitHub: <a href="https://github.com/johnrolandgarche" target="_blank">My Projects</a></p>
-    </section>
+            <section id="skills" class="section" aria-labelledby="skills-title">
+                <div class="section-heading">
+                    <h2 id="skills-title">My Skills</h2>
+                </div>
+                <div class="skills-grid">
+                    <div class="skill-group">
+                        <h3>Coding Languages</h3>
+                        <div class="skills-container">
+                            <span class="skill language">HTML</span>
+                            <span class="skill language">CSS</span>
+                            <span class="skill language">Basic PHP</span>
+                            <span class="skill language">JavaScript</span>
+                            <span class="skill language">SQL</span>
+                        </div>
+                    </div>
+                    <div class="skill-group">
+                        <h3>General Skills</h3>
+                        <div class="skills-container">
+                            <span class="skill">Communication</span>
+                            <span class="skill">Problem Solving</span>
+                            <span class="skill">Basic Graphic Design</span>
+                            <span class="skill">Basic UI/UX Design</span>
+                            <span class="skill">Basic Troubleshooting</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
 
-    <footer>
-        <p>&copy; 2026 Marky Louise A. Gonzales. All Rights Reserved.</p>
+            <section id="projects" class="section" aria-labelledby="projects-title">
+                <div class="section-heading">
+                    <h2 id="projects-title">My Projects</h2>
+                </div>
+                <div class="projects-grid">
+                    <article class="project-card">
+                        <h3>Personal Portfolio Website</h3>
+                        <p>A website showcasing my background, skills,
+                        and projects using HTML and CSS.</p>
+                    </article>
+                    <article class="project-card">
+                        <h3>KCC Landing Page</h3>
+                        <p>A responsive landing page for KCC with modern design and functionality.</p>
+                    </article>
+                </div>
+            </section>
+
+            <section id="contact" class="section contact-section" aria-labelledby="contact-title">
+                <div class="contact-card">
+                    <div class="section-heading">
+                        <h2 id="contact-title">Contact Me</h2>
+                    </div>
+                    <div class="contact-details">
+                        <p>Email: johnrolandgarche@email.com</p>
+                        <p>Facebook: <a href="https://www.facebook.com/johnroland.garche" target="_blank" rel="noopener noreferrer">John Roland Garche</a></p>
+                        <p>GitHub: <a href="https://github.com/johnrolandgarche" target="_blank" rel="noopener noreferrer">My Projects</a></p>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; 2026 John Roland Garche. All Rights Reserved.</p>
     </footer>
-
 </body>
 </html>
